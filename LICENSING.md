@@ -1,43 +1,41 @@
 # Licensing
 
-Three layers, three licences. They are separate on purpose: code, method and data have different users and different risks.
+This project is licensed in three layers, because the code, the method and the data are separate works with separate users.
 
-| Layer | Files | Licence | Why this one |
-| --- | --- | --- | --- |
-| Code and architecture | `greenearthx_index/`, `tests/`, `docs/`, `paper/make_paper.py`, `pyproject.toml` | Apache License 2.0 (`LICENSE`) | Patent grant, trademark clause, attribution, permits a closed derivative |
-| Model specification and derived index | `paper/`, `GreenEarthX Index.md`, `data/greenearthx_index.csv`, `data/cepci_extended.csv` | CC BY 4.0 (`LICENSE-MODEL`) | Attribution is the point: a commercial user must say where the index came from |
-| Input data | `data/annual_series.csv`, `data/annual_series_levels.csv`, `data/sub_index_weights.csv`, `data/cepci_sub_indices.csv` | Public domain (US government) plus CC BY 4.0 on the compilation (`LICENSE-DATA`) | The source series are free by law; the compilation carries attribution |
+## The three layers
 
-## Why Apache 2.0 and not MIT
+| Layer | Files | Licence |
+| --- | --- | --- |
+| Code and architecture | `greenearthx_index/`, `tests/`, `docs/`, `paper/make_paper.py`, `pyproject.toml` | Apache License 2.0 ([`LICENSE`](LICENSE)) |
+| Model specification and derived index | `paper/`, `GreenEarthX Index.md`, `data/greenearthx_index.csv`, `data/cepci_extended.csv` | CC BY 4.0 ([`LICENSE-MODEL`](LICENSE-MODEL)) |
+| Input data | `data/annual_series.csv`, `data/annual_series_levels.csv`, `data/sub_index_weights.csv`, `data/cepci_sub_indices.csv` | Public domain plus CC BY 4.0 on the compilation ([`LICENSE-DATA`](LICENSE-DATA)) |
 
-Both are permissive and both allow commercial use. Apache 2.0 adds two things a company adopting this package needs.
+## What each licence allows
 
-The patent grant. A contributor cannot later assert a patent over the implementation they contributed. MIT is silent on patents, which is the wrong silence for a numerical method used in capital estimates.
+- **Apache 2.0 (code).** Use, modification, distribution and commercial use, with attribution. It includes an express patent grant and does not grant the project name.
+- **CC BY 4.0 (specification and derived index).** Use, modification and commercial use, with attribution.
+- **Public domain plus CC BY 4.0 (data).** The source series are works of the US government and are redistributed without restriction. The compilation carries the CC BY 4.0 attribution requirement.
 
-The trademark clause. The licence grants copyright and patent rights, and explicitly does not grant rights to the project name. That is what stops a fork from being published as "GreenEarthX Index".
+## Why Apache 2.0 for the code and not MIT
 
-## Can the project go closed later
+Both licences are permissive and allow commercial use. Apache 2.0 adds two terms that suit a numerical method used in capital estimates. It grants a patent licence, so a contributor cannot later assert a patent over the implementation. It also withholds the project name, so a fork cannot be published as "GreenEarthX Index". MIT is silent on both points.
 
-Not for anything already published. An open licence is irrevocable for the version it covers: everyone who received version 1.0 under Apache 2.0 may use, modify and redistribute it under those terms forever. Nothing in this repository can change that, and nothing should try.
+## Releasing a future version under a different licence
 
-What is possible is a split: the current version stays open, and a future version with additional work is released commercially. That path has one hard requirement, and it is legal rather than technical.
+A licence cannot be revoked for a version already published. Every recipient of version 1.0 may use it under Apache 2.0 and CC BY 4.0 indefinitely.
 
-**The project must hold the rights to every line in the closed version.** If one external contributor adds ten lines without assigning or licensing their contribution broadly enough, those ten lines block the commercial release or force a rewrite. This is why `CONTRIBUTING.md` requires a Contributor Licence Agreement rather than only a sign-off.
+A future version may be released under a different licence, including a commercial one, only if the project holds sufficient rights to every contribution it contains. Contributions are therefore accepted under a Contributor Licence Agreement (see [`CONTRIBUTING.md`](CONTRIBUTING.md)), which grants the project the right to relicense. Contributors retain their copyright.
 
-If you would rather never deal with a CLA, the alternative is to keep a single permanent open licence and accept that a closed edition is off the table. That is a legitimate choice. It is not reversible once contributions arrive.
+## Contributor Licence Agreement
 
-## What the CLA has to say
-
-A CLA suitable for this project grants the project a perpetual, worldwide, royalty-free, irrevocable copyright licence, a patent licence, and the right to relicense the contribution under any licence the project chooses, including a proprietary one. The contributor keeps their copyright. The Apache Software Foundation's Individual CLA and the Harmony templates are both acceptable bases.
+The CLA used by this project grants a perpetual, worldwide, royalty-free, irrevocable copyright licence, a patent licence, and the right to relicense the contribution, including under a proprietary licence. Contributors keep their copyright. The Apache Software Foundation Individual CLA and the Harmony templates are suitable bases.
 
 ## Trademarks
 
-"GreenEarthX" and "GreenEarthX Index" are trademarks of GreenEarthX. Neither licence grants them.
+"GreenEarthX" and "GreenEarthX Index" are trademarks of GreenEarthX and are not granted by any licence in this repository. A fork may reuse the code and the data under their licences. A modified index must be published under a different name.
 
-A fork may keep the code and the data under their licences, and must rename the series if it changes the method, the weights, the anchor or the data vintage. Presenting a modified index as "GreenEarthX Index" is the one thing the licences do not permit, and it is the reason the trademark clause exists.
-
-"The Chemical Engineering Plant Cost Index" and "CEPCI" belong to Access Intelligence LLC. This project is not affiliated with them. The historical values up to 2024 are reproduced as factual reference data, no paywalled value is redistributed, and the derived series must not be labelled CEPCI in anything published.
+"The Chemical Engineering Plant Cost Index" and "CEPCI" are trademarks of Access Intelligence LLC. This project is not affiliated with, endorsed by, or sponsored by Access Intelligence LLC. Published CEPCI values up to 2024 are reproduced as factual reference data; no value behind the publisher's subscription is redistributed; and the derived series must not be labelled CEPCI.
 
 ## Third-party material
 
-No third-party code is vendored. The input series are redistributed under their public-domain status and are attributed in `sources/sources.md` and `LICENSE-DATA`. If a dependency is ever added, it must be permissively licensed, pinned, and recorded here with its licence.
+No third-party code is vendored. The input series are redistributed under their public-domain status and are attributed in [`sources/sources.md`](sources/sources.md) and [`LICENSE-DATA`](LICENSE-DATA). A future dependency must be permissively licensed, pinned, and recorded here.
