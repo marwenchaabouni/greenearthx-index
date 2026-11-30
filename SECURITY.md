@@ -17,14 +17,21 @@ The realistic risks are therefore not remote code execution. They are disclosure
 | Impersonation of the series | Low | The trademark clause in `LICENSING.md` requires a fork to rename a modified series |
 | Supply-chain attack through CI | Low | CI runs the test suite only and holds no deployment credential; fork pull requests never receive secrets |
 
-## Recommended repository settings
+## Repository settings
 
-The following settings reduce the risks above. They are listed here so that a reviewer can confirm them.
+The following are enabled on the public repository:
 
-- Branch protection on `main`: no direct push, one approving review, and a required status check on the test suite.
-- Code-owner review for `greenearthx_index/` and `data/`.
-- Signed commits encouraged; the CLA check as a required status.
-- Secret scanning and dependency alerts enabled.
+- **Branch protection on `main`**: force pushes and branch deletion are blocked, and the rules apply to administrators as well.
+- **Secret scanning and push protection**: a credential that matches a known pattern is blocked before it is pushed.
+- **Dependabot alerts and security updates**: a vulnerable action or dependency is surfaced in the Security tab, and a fix pull request is opened.
+- **Private vulnerability reporting**: the private channel used by the reporting section below.
+
+The following are recommended as the project gains contributors:
+
+- Require a pull request with one approving review before merging to `main`.
+- Require the `tests` workflow to pass before merging.
+- Require a code owner to review changes to `greenearthx_index/` and `data/`.
+- Require signed commits and the CLA check.
 
 ## Out of scope
 

@@ -33,6 +33,10 @@ First public version.
 
 - The series figure drew its data lines with raw year and value numbers instead of pixel coordinates, so the history, projection and range were off-canvas. `docs/make_figure.py` now maps every data point through the axis functions, and `tests/test_docs.py` pins the figure rebuilds byte for byte.
 
+### Security
+
+- Enabled on the public repository: branch protection on `main` (force pushes and deletion blocked, enforced for administrators), secret scanning with push protection, Dependabot alerts and security updates, and private vulnerability reporting. `SECURITY.md` lists what is enabled and what remains to enable as contributors join.
+
 ### Notes
 
 - The one-year and two-year forecast skill against a random walk is negative on the pinned vintage. The index is a medium-horizon instrument and the paper states this openly rather than reporting only the fit.
