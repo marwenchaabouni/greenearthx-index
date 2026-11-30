@@ -399,15 +399,16 @@ def main() -> int:
             num(r["high"]),
             r["status"],
             r["cepci_published"],
+            r.get("cepci_reference", ""),
         ]
         for r in result.rows
         if r["year"] >= 2013
     ]
     tables["series"] = table(
         "series",
-        ["Year", "Index", "Low", "High", "Status", "Published CEPCI"],
+        ["Year", "Index", "Low", "High", "Status", "Published CEPCI", "Derived 2025 reference"],
         rows,
-        ["---"] + ["---:"] * 3 + ["---", "---:"],
+        ["---"] + ["---:"] * 3 + ["---", "---:", "---:"],
     )
 
     # --- T15 appendix: sub-indices -----------------------------------------

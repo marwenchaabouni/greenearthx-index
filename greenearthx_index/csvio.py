@@ -1,10 +1,17 @@
 """Writers for the published artefacts.
 
 Two files are produced:
-  greenearthx_index.csv   full series with the band, the status and the published
-                          CEPCI alongside, for humans and for charts
+  greenearthx_index.csv   full series with the band, the status, the published
+                          CEPCI alongside and, separately, the derived 2025
+                          reference level, for humans and for charts
   cepci_extended.csv      year,cepci only, the two-column shape that any cost
                           model escalates with: value = cost * G(target) / G(source)
+
+The two reference columns are kept apart on purpose. ``cepci_published`` carries
+a CEPCI value only where the publisher has published one, which is 2024 and
+earlier. ``cepci_reference`` carries the 2025 level implied by the publisher's
+stated +1.6% rate; it is derived, not published, and it is never placed in the
+published column.
 """
 
 from __future__ import annotations
@@ -23,7 +30,7 @@ from .constants import (
 )
 from .model import AnnualData, IndexResult
 
-SERIES_COLUMNS = ["year", "index", "low", "high", "status", "cepci_published"]
+SERIES_COLUMNS = ["year", "index", "low", "high", "status", "cepci_published", "cepci_reference"]
 
 
 def write_series(result: IndexResult, path: str | pathlib.Path) -> pathlib.Path:
@@ -39,7 +46,8 @@ def write_series(result: IndexResult, path: str | pathlib.Path) -> pathlib.Path:
                     f"{row['low']:.1f}",
                     f"{row['high']:.1f}",
                     row["status"],
-                    row["cepci_published"],
+                    row.get("cepci_published", ""),
+                    row.get("cepci_reference", ""),
                 ]
             )
     return path

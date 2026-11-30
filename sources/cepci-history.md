@@ -28,7 +28,7 @@ The 2025 annual average is described in the free abstract of the publisher's own
 
 https://www.chemengonline.com/inflationary-pressures-push-2025-cepci-annual-average-higher-than-2024
 
-Read carefully, this gives a **rate, not a level**: 2025 is +1.6% on 2024. Applying it to 800.0 gives 812.8, which is arithmetic, not a printed figure. The constants module records it as a reference with that exact caveat, and never uses it as an input. Its role is one out-of-sample check: the index returns 824.7 for 2025, about 1.5% above the published value.
+Read carefully, this gives a **rate, not a level**: 2025 is +1.6% on 2024. Applying it to 800.0 gives 812.8, which is arithmetic, not a printed figure. The constants module records it as a reference with that exact caveat, never uses it as an input, and it is carried in a separate column from the published values so it is never presented as a published CEPCI level. Its role is one out-of-sample check: the index returns 824.7 for 2025, about 1.5% above that derived reference.
 
 ## What this means for anyone escalating a cost
 

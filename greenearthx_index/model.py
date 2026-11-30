@@ -191,11 +191,16 @@ def build(data: AnnualData, horizon: int = HORIZON, band: dict[int, float] | Non
                 "high": value,
                 "status": "published",
                 "cepci_published": f"{value:.1f}",
+                "cepci_reference": "",
             }
         )
 
     for year in range(ANCHOR_YEAR + 1, data.latest + 1):
         value = raw_index(data, year) * scale
+        # No CEPCI level is published after the anchor year. Where the publisher
+        # stated a rate (2025), the level it implies is carried in a separate
+        # column, never in "cepci_published", so a derived number is never
+        # labelled as a published one.
         reference = CEPCI_REFERENCE.get(year, {}).get("value")
         rows.append(
             {
@@ -204,7 +209,8 @@ def build(data: AnnualData, horizon: int = HORIZON, band: dict[int, float] | Non
                 "low": value,
                 "high": value,
                 "status": "measured",
-                "cepci_published": "" if reference is None else f"{reference:.1f}",
+                "cepci_published": "",
+                "cepci_reference": "" if reference is None else f"{reference:.1f}",
             }
         )
 
@@ -218,6 +224,7 @@ def build(data: AnnualData, horizon: int = HORIZON, band: dict[int, float] | Non
                 "high": projected["high"][year],
                 "status": "projected",
                 "cepci_published": "",
+                "cepci_reference": "",
             }
         )
 

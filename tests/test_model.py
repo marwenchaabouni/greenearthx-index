@@ -80,10 +80,22 @@ class TestModel(unittest.TestCase):
 
         self.assertAlmostEqual(basket(self.data)[BASE_YEAR], 1.0, places=9)
 
-    def test_2025_tracks_the_published_value(self):
-        published = CEPCI_REFERENCE[2025]["value"]
+    def test_2025_tracks_the_derived_reference(self):
+        reference = CEPCI_REFERENCE[2025]["value"]
         measured = self.result.row(2025)["index"]
-        self.assertLess(abs(measured / published - 1), 0.03)
+        self.assertLess(abs(measured / reference - 1), 0.03)
+
+    def test_no_derived_value_is_labelled_published(self):
+        # cepci_published carries a value only where CEPCI published one, which
+        # is 2024 and earlier. The 2025 level is derived and lives in its own
+        # column, so no derived number is ever presented as published.
+        for row in self.result.rows:
+            if row["cepci_published"]:
+                with self.subTest(year=row["year"]):
+                    self.assertIn(row["year"], CEPCI_PUBLISHED)
+        self.assertEqual(self.result.row(2025)["cepci_published"], "")
+        self.assertEqual(self.result.row(2025)["cepci_reference"], "812.8")
+        self.assertEqual(self.result.row(2026)["cepci_reference"], "")
 
     def test_partial_year_is_not_treated_as_complete(self):
         self.assertEqual(self.result.latest, 2026)

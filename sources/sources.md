@@ -33,6 +33,7 @@ Brent is read from the weekly spot table on the EIA page, averaged to a month, t
 | EIA spot prices | US government work, public domain | free to fetch, store, redistribute |
 | CEPCI 1990-2024 | published values, trademark of Access Intelligence LLC | used as a historical reference and as the join point; the numbers are widely republished as facts, the name is not ours |
 | CEPCI 2025 and later | paywalled | not redistributed, not used as an input |
+| CEPCI 2025 rate | publisher abstract, free | only the rate (+1.6% on 2024) is public; the level 812.8 is derived and carried in `cepci_reference`, never in `cepci_published` |
 | Location factors | published table (Towler & Sinnott, 2022, Table 7.7) | an indicative external input, attributed in `location-factors.md` |
 
 This is why the index is built from the six series and not from CEPCI: the inputs are free, and the result can be published without touching anyone's subscription.

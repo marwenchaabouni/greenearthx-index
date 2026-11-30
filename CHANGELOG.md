@@ -31,6 +31,7 @@ First public version.
 
 ### Fixed
 
+- The derived 2025 reference level (812.8) was carried in the `cepci_published` column, which reads as an official published CEPCI value. The publisher has stated only the +1.6% rate for 2025, not the level. The two are now kept apart: `cepci_published` holds a value only where CEPCI has published one (2024 and earlier), and the derived level lives in a new `cepci_reference` column. `tests/test_model.py` enforces the separation so a derived value cannot re-enter the published column, and the paper's appendix table, the README and the source notes state that 2025 is derived.
 - The series figure drew its data lines with raw year and value numbers instead of pixel coordinates, so the history, projection and range were off-canvas. `docs/make_figure.py` now maps every data point through the axis functions, and `tests/test_docs.py` pins the figure rebuilds byte for byte.
 
 ### Security

@@ -29,7 +29,7 @@ The values marked "code" are enforced by `tests/test_assumptions.py`, which read
 | --- | --- | --- | --- |
 | A-01 | Published CEPCI source | University of Manchester GCED open table, 1990-2024, accessed 2026-04-07 | The only open mirror of the published history. It is the join point; it adds no new value. |
 | A-02 | Last open CEPCI year | 2024 | The publisher stopped printing the index in September 2024. Anything later is subscription-only and is not redistributed. |
-| A-03 | 2025 reference level | 812.8, derived as 800.0 x 1.016 | The publisher stated only the rate (+1.6%) in a free abstract; the level is arithmetic, and is used for comparison only, never as an input. |
+| A-03 | 2025 reference level | 812.8, derived as 800.0 x 1.016 | The publisher stated only the rate (+1.6%) in a free abstract. The level is arithmetic, used only as an external check, never as an input, and never placed in the published-CEPCI column. |
 | A-04 | Input cost factors | Six BLS series: WPU1017 (steel), WPU11 (machinery), WPU117 (electrical), CES2000000008 (construction labour), PCU541330541330 (engineering services), WPUSI012011 (construction materials) | Public, free, monthly, with the required history. Detail in `sources/sources.md`. |
 | A-05 | Cycle price | EIA Europe Brent Spot Price FOB, annual mean | Fuel price is a common demand driver of both green and grey energy projects, so it proxies whole-sector EPC capacity tightness rather than shifting demand between technologies. |
 | A-06 | Annual aggregation | Mean of the twelve monthly observations | Matches how the incumbent defines its annual value. |
@@ -112,3 +112,9 @@ The values marked "code" are enforced by `tests/test_assumptions.py`, which read
 | A-43 | Cost basis | The index is on a US Gulf Coast basis, matching the basis of the plant-cost correlations in the reference texts | Any other location needs a location factor applied to the escalated result. |
 | A-44 | Location-factor source | Towler & Sinnott (2022), *Chemical Engineering Design*, 3rd ed., Table 7.7 | A published, citable table on a US Gulf Coast basis, the same basis as the plant-cost correlations in the reference texts. |
 | A-45 | Location-factor nature | Indicative relative construction costs, not current-year values and not time-varying | They carry the place dimension only; time is carried by the index. They move with exchange rates and local content and should be replaced by project-specific data where available. |
+
+## 10. Provenance of the reference values
+
+| ID | Assumption | Choice | Rationale and impact |
+| --- | --- | --- | --- |
+| A-46 | Separate published from derived | `cepci_published` carries a value only where CEPCI has published one, which is 2024 and earlier; the derived 2025 level lives in its own column, `cepci_reference` | A derived number is never presented as a published one. `tests/test_model.py` enforces the separation, so a derived value cannot re-enter the published column. |
