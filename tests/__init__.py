@@ -9,6 +9,7 @@ question about the index:
   test_assumptions.py       does ASSUMPTIONS.md still agree with the code?
   test_shipped_files.py     does a rebuild reproduce the shipped CSVs?
   test_consumer_contract.py does the exported file keep the format a cost model reads?
+  test_docs.py              are the generated figures present and reproducible?
 
 Run them with:
 
