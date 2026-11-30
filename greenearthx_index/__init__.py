@@ -24,6 +24,7 @@ from .constants import (
     WEIGHTS,
 )
 from .model import IndexResult, build, project
+from .locations import escalate_local, factor_for
 from .sources import fetch_annual, read_pinned, write_pinned
 
 __all__ = [
@@ -40,6 +41,8 @@ __all__ = [
     "IndexResult",
     "build",
     "project",
+    "escalate_local",
+    "factor_for",
     "fetch_annual",
     "read_pinned",
     "write_pinned",

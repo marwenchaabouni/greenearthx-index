@@ -13,6 +13,7 @@ import pathlib
 from .constants import BETA, FACTORS, HORIZON
 from .csvio import (
     write_levels,
+    write_location_factors,
     write_series,
     write_sub_indices,
     write_two_column,
@@ -85,8 +86,9 @@ def main(argv: list[str] | None = None) -> int:
     write_weights(args.out / "sub_index_weights.csv")
     write_sub_indices(args.out / "cepci_sub_indices.csv")
     write_levels(data, args.out / "annual_series_levels.csv")
+    write_location_factors(args.out / "location_factors.csv")
     print()
-    print(f"wrote 5 files to {args.out}")
+    print(f"wrote 6 files to {args.out}")
     return 0
 
 

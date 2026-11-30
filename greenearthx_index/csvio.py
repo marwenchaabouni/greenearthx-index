@@ -12,7 +12,15 @@ from __future__ import annotations
 import csv
 import pathlib
 
-from .constants import CEPCI_SUB_INDICES, FACTORS, SUB_INDEX_WEIGHTS, CYCLE
+from .constants import (
+    CEPCI_SUB_INDICES,
+    CYCLE,
+    FACTORS,
+    LOCATION_FACTOR_BASIS,
+    LOCATION_FACTOR_SOURCE,
+    LOCATION_FACTORS,
+    SUB_INDEX_WEIGHTS,
+)
 from .model import AnnualData, IndexResult
 
 SERIES_COLUMNS = ["year", "index", "low", "high", "status", "cepci_published"]
@@ -103,5 +111,24 @@ def write_levels(data: AnnualData, path: str | pathlib.Path) -> pathlib.Path:
                 + [f"{data.values[name][year]:.4f}" for name in FACTORS]
                 + [f"{data.values[CYCLE][year]:.4f}"]
                 + [1 if data.partial.get(year) else 0]
+            )
+    return path
+
+
+def write_location_factors(path: str | pathlib.Path) -> pathlib.Path:
+    """The location-factor table, with its basis and its source."""
+    path = pathlib.Path(path)
+    with open(path, "w", newline="", encoding="utf-8") as handle:
+        writer = csv.writer(handle)
+        writer.writerow(["region", "location", "factor", "basis", "source"])
+        for row in LOCATION_FACTORS:
+            writer.writerow(
+                [
+                    row["region"],
+                    row["location"],
+                    f"{row['factor']:.2f}",
+                    LOCATION_FACTOR_BASIS,
+                    LOCATION_FACTOR_SOURCE,
+                ]
             )
     return path

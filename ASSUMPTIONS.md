@@ -18,7 +18,8 @@ The values marked "code" are enforced by `tests/test_assumptions.py`, which read
   "band_floor_fraction": 0.05,
   "calibration_first_year": 2013,
   "calibration_last_year": 2024,
-  "factor_count": 6
+  "factor_count": 6,
+  "location_basis_region": "US Gulf Coast"
 }
 ```
 
@@ -103,3 +104,11 @@ The values marked "code" are enforced by `tests/test_assumptions.py`, which read
 | A-40 | Specification and derived-index licence | CC BY 4.0 | A commercial user must state where the index came from. |
 | A-41 | Data licence | Public domain (US government) plus CC BY 4.0 on the compilation | The source series are free by law; the compilation carries attribution. |
 | A-42 | Reversibility | An open version cannot be revoked; a future closed edition is possible only with a CLA on every contribution | Stated in `LICENSING.md` and enforced in `CONTRIBUTING.md`. |
+
+## 9. Location factors
+
+| ID | Assumption | Choice | Rationale and impact |
+| --- | --- | --- | --- |
+| A-43 | Cost basis | The index is on a US Gulf Coast basis, matching the basis of the plant-cost correlations in the reference texts | Any other location needs a location factor applied to the escalated result. |
+| A-44 | Location-factor source | Towler & Sinnott (2022), *Chemical Engineering Design*, 3rd ed., Table 7.7 | A published, citable table, the same reference as the companion method paper. |
+| A-45 | Location-factor nature | Indicative relative construction costs, not current-year values and not time-varying | They carry the place dimension only; time is carried by the index. They move with exchange rates and local content and should be replaced by project-specific data where available. |

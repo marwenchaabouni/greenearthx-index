@@ -10,6 +10,7 @@ question about the index:
   test_shipped_files.py     does a rebuild reproduce the shipped CSVs?
   test_consumer_contract.py does the exported file keep the format a cost model reads?
   test_docs.py              are the generated figures present and reproducible?
+  test_locations.py         do the location factors and the localised path behave as documented?
 
 Run them with:
 

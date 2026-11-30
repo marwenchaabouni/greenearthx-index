@@ -35,6 +35,9 @@ from greenearthx_index.constants import (  # noqa: E402
     CEPCI_SUB_INDICES,
     FACTORS,
     HORIZON,
+    LOCATION_FACTOR_BASIS,
+    LOCATION_FACTOR_SOURCE,
+    LOCATION_FACTORS,
     SUB_INDEX_WEIGHTS,
     WEIGHTS,
 )
@@ -415,6 +418,14 @@ def main() -> int:
         ["---", "---:"],
     )
 
+    # --- T16 location factors ----------------------------------------------
+    tables["location_factors"] = table(
+        "location_factors",
+        ["Region", "Location", "Factor"],
+        [[row["region"], row["location"], f"{row['factor']:.2f}"] for row in LOCATION_FACTORS],
+        ["---", "---", "---:"],
+    )
+
     # ---------------------------------------------------------------------
     # values used inline in the prose
 
@@ -499,6 +510,8 @@ def main() -> int:
         "latest": str(result.latest),
         "complete": str(result.last_complete),
         "brent": f"{result.brent_latest:.1f}",
+        "location_basis": LOCATION_FACTOR_BASIS,
+        "location_source": LOCATION_FACTOR_SOURCE,
         "n_tests": count_tests(),
     }
 

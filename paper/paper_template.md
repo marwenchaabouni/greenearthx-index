@@ -131,6 +131,18 @@ Brent spot, Europe FOB, annual mean in USD per barrel, is used as the demand-cyc
 
 The lag is one year, reflecting the delay between a price signal, an investment decision, and the resulting pressure on the supply chain.
 
+### 3.5 Location factors
+
+The index is on a United States basis, specifically {{v:location_basis}}, which is the basis of the plant-cost correlations in the standard reference texts. To use it elsewhere, a cost is escalated as usual and then multiplied by a location factor for the target location:
+
+$$\mathrm{cost}_{\text{local}}(T, L) = \mathrm{cost}_{\text{US}}(t) \cdot \frac{G(T)}{G(t)} \cdot \mathrm{LF}(L)$$
+
+The shipped table is a citable, indicative set of factors. It carries the place dimension only, because time is carried by the index itself; it should be replaced by project-specific data where one exists.
+
+{{t:location_factors}}
+
+Source: {{v:location_source}}.
+
 ---
 
 ## 4. Model

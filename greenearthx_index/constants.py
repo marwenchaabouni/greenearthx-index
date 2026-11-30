@@ -134,3 +134,42 @@ BAND_GROWTH_STEP = 0.02          # +/- points on the basket growth
 BAND_GROWTH_CAP = 0.06           # highest growth the high case may use
 BAND_FUEL_LOW = 0.75             # fuel multiplier, low case
 BAND_FUEL_HIGH = 1.25            # fuel multiplier, high case
+
+# --- Location factors ------------------------------------------------------
+# Relative capital construction cost by location, expressed on a US Gulf Coast
+# basis (the same basis as this index). A local cost is the escalated US cost
+# multiplied by the factor for the target location.
+#
+# Source: Towler, G., & Sinnott, R. (2022). Chemical Engineering Design
+# (3rd ed.). Butterworth-Heinemann, Table 7.7, "Location factors".
+# These are indicative relative values; they move with currency exchange rates
+# and local practice, and should be replaced by project-specific data where it
+# exists. See sources/location-factors.md for the caveats.
+LOCATION_FACTOR_BASIS = "US Gulf Coast"
+LOCATION_FACTOR_SOURCE = (
+    "Towler, G., & Sinnott, R. (2022). Chemical Engineering Design, "
+    "3rd ed., Table 7.7"
+)
+LOCATION_FACTORS: list[dict] = [
+    {"location": "US Gulf Coast", "region": "United States", "factor": 1.00},
+    {"location": "US Midwest", "region": "United States", "factor": 1.02},
+    {"location": "US East Coast", "region": "United States", "factor": 1.04},
+    {"location": "US West Coast", "region": "United States", "factor": 1.07},
+    {"location": "Canada (Ontario)", "region": "Canada", "factor": 1.00},
+    {"location": "Canada (Fort McMurray)", "region": "Canada", "factor": 1.60},
+    {"location": "Mexico", "region": "Latin America", "factor": 1.03},
+    {"location": "Brazil", "region": "Latin America", "factor": 1.14},
+    {"location": "United Kingdom", "region": "Europe", "factor": 1.02},
+    {"location": "Germany", "region": "Europe", "factor": 1.11},
+    {"location": "France", "region": "Europe", "factor": 1.13},
+    {"location": "Italy", "region": "Europe", "factor": 1.14},
+    {"location": "Netherlands", "region": "Europe", "factor": 1.19},
+    {"location": "Russia", "region": "Europe", "factor": 1.53},
+    {"location": "Middle East", "region": "Middle East", "factor": 1.07},
+    {"location": "India", "region": "Asia Pacific", "factor": 1.02},
+    {"location": "Southeast Asia", "region": "Asia Pacific", "factor": 1.12},
+    {"location": "China (imported)", "region": "Asia Pacific", "factor": 1.12},
+    {"location": "China (indigenous)", "region": "Asia Pacific", "factor": 0.61},
+    {"location": "Japan", "region": "Asia Pacific", "factor": 1.26},
+    {"location": "Australia", "region": "Asia Pacific", "factor": 1.21},
+]

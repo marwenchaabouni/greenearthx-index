@@ -31,6 +31,7 @@ from greenearthx_index.constants import (  # noqa: E402
     CYCLE_LAG,
     FACTORS,
     HORIZON,
+    LOCATION_FACTOR_BASIS,
     TREND_WINDOW,
 )
 
@@ -77,6 +78,9 @@ class TestAssumptionBlock(unittest.TestCase):
 
     def test_factor_count_matches_the_code(self):
         self.assertEqual(self.core["factor_count"], len(FACTORS))
+
+    def test_location_basis_matches_the_code(self):
+        self.assertEqual(self.core["location_basis_region"], LOCATION_FACTOR_BASIS)
 
     def test_band_floor_matches_the_envelope_default(self):
         default = inspect.signature(v.error_envelope).parameters["floor"].default
