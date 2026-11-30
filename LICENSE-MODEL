@@ -1,0 +1,59 @@
+GreenEarthX Index model specification and derived index values
+=============================================================
+
+Copyright (c) 2026 Marwen Chaabouni, GreenEarthX
+
+This licence covers the model specification, the technical paper, the
+documentation in this repository, and the derived index values published in
+data/greenearthx_index.csv and data/cepci_extended.csv.
+
+These materials are licensed under the Creative Commons Attribution 4.0
+International Licence (CC BY 4.0).
+
+You are free to:
+
+  Share    copy and redistribute the material in any medium or format, for any
+           purpose, including commercially.
+
+  Adapt    remix, transform, and build upon the material, for any purpose,
+           including commercially.
+
+Under the following terms:
+
+  Attribution
+           You must give appropriate credit, provide a link to the licence, and
+           indicate if changes were made. You may do so in any reasonable
+           manner, but not in any way that suggests the licensor endorses you
+           or your use.
+
+  No additional restrictions
+           You may not apply legal terms or technological measures that
+           legally restrict others from doing anything the licence permits.
+
+The full legal code is at:
+
+  https://creativecommons.org/licenses/by/4.0/legalcode
+
+Attribution in practice: cite the work as
+
+  Chaabouni, M. (2026). GreenEarthX Index: a reproducible, forecastable plant
+  cost index for the post-CEPCI era. GreenEarthX.
+  https://github.com/marwenchaabouni/greenearthx-index
+
+and state clearly, where the index is used in a report or a product, that the
+values are produced by the GreenEarthX Index and not by the Chemical
+Engineering Plant Cost Index.
+
+Scope note.
+
+The code in this repository is licensed separately under the Apache License
+2.0, see LICENSE. The input series are licensed separately, see LICENSE-DATA.
+
+"The Chemical Engineering Plant Cost Index" and "CEPCI" are trademarks of
+Access Intelligence LLC. This project is not affiliated with, endorsed by, or
+sponsored by Access Intelligence LLC, and it redistributes no value that sits
+behind their subscription.
+
+"GreenEarthX" and "GreenEarthX Index" are trademarks of GreenEarthX and are not
+granted by this licence. A modified version of the index must not be presented
+under these names.

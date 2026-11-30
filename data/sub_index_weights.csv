@@ -1,0 +1,7 @@
+factor,series_id,title,provider,cepci_2002_categories,weight_raw,weight_normalised
+steel,WPU1017,"PPI, steel mill products",BLS,"heat exchangers and tanks + pipes, valves, fittings + structural supports and misc.",0.3203,0.3203
+machinery,WPU11,"PPI, machinery",BLS,process machinery + pumps and compressors + process instruments,0.1502,0.1502
+electrical,WPU117,"PPI, electrical equipment",BLS,electrical equipment,0.0350,0.0350
+labour,CES2000000008,"Average hourly earnings, construction",BLS,construction labour,0.2903,0.2903
+engineering,PCU541330541330,"PPI, engineering services",BLS,engineering and supervision,0.1582,0.1582
+buildings,WPUSI012011,"PPI, construction materials",BLS,buildings,0.0460,0.0460

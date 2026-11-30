@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "greenearthx-index"
+version = "1.0.0"
+description = "A forecastable plant-cost escalation index on the CEPCI scale, built only from public BLS and EIA data"
+requires-python = ">=3.10"
+license = { text = "Apache-2.0" }
+authors = [{ name = "Marwen Chaabouni", email = "marwen123.c@gmail.com" }]
+keywords = ["techno-economic assessment", "cost index", "CEPCI", "capex", "escalation"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: Apache Software License",
+    "Operating System :: OS Independent",
+    "Topic :: Scientific/Engineering",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/marwenchaabouni/greenearthx-index"
+Repository = "https://github.com/marwenchaabouni/greenearthx-index"
+Issues = "https://github.com/marwenchaabouni/greenearthx-index/issues"
+
+[project.optional-dependencies]
+dev = ["pandas"]
+
+[project.scripts]
+greenearthx-index = "greenearthx_index.cli:main"
+
+[tool.setuptools]
+packages = ["greenearthx_index"]

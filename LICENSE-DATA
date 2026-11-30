@@ -1,0 +1,53 @@
+GreenEarthX Index input data
+============================
+
+Copyright (c) 2026 Marwen Chaabouni, GreenEarthX
+
+This licence covers the data files in this repository:
+
+  data/annual_series.csv          annual means of the six BLS series and Brent
+  data/annual_series_levels.csv   the same series, published for audit
+  data/sub_index_weights.csv      the weight table
+  data/cepci_sub_indices.csv      the published CEPCI sub-index shares
+
+Two different rights apply, and they are not the same.
+
+1. The input series are works of the United States Government.
+
+   Producer Price Indexes and average hourly earnings are published by the
+   U.S. Bureau of Labor Statistics. Spot fuel prices are published by the
+   U.S. Energy Information Administration. As works of the U.S. federal
+   government they are in the public domain, and they are redistributed here
+   without restriction so that the index can be rebuilt offline.
+
+2. The compilation, the annual aggregation and the derived tables are released
+   under CC BY 4.0.
+
+   Where the selection, arrangement or transformation is itself protectable,
+   it is licensed under the Creative Commons Attribution 4.0 International
+   Licence. The full legal code is at:
+
+     https://creativecommons.org/licenses/by/4.0/legalcode
+
+3. Published CEPCI values up to 2024.
+
+   The historical CEPCI values reproduced in data/cepci_extended.csv and in
+   greenearthx_index/constants.py are factual reference data, used as the join
+   point with published history. They are not claimed here. The name and the
+   underlying publication are the property of Access Intelligence LLC, and no
+   value behind their subscription is redistributed by this repository.
+
+Attribution in practice: cite the data as
+
+  Chaabouni, M. (2026). GreenEarthX Index, pinned annual data vintage.
+  GreenEarthX. https://github.com/marwenchaabouni/greenearthx-index
+
+and cite the underlying series through their agencies:
+
+  U.S. Bureau of Labor Statistics, series WPU1017, WPU11, WPU117,
+  CES2000000008, PCU541330541330, WPUSI012011.
+  U.S. Energy Information Administration, Europe Brent Spot Price FOB.
+
+The code that produces these files is licensed under the Apache License 2.0,
+see LICENSE. The model specification and the derived index values are licensed
+under CC BY 4.0, see LICENSE-MODEL.

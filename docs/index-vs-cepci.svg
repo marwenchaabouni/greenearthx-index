@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="500" viewBox="0 0 960 500" font-family="Georgia, serif">
+<rect width="960" height="500" fill="#ffffff"/>
+<line x1="76" y1="411.6" x2="750" y2="411.6" stroke="#e6e8eb" stroke-width="1"/>
+<text x="64" y="415.6" text-anchor="end" font-size="13" fill="#8a8f98">400</text>
+<line x1="76" y1="358.8" x2="750" y2="358.8" stroke="#e6e8eb" stroke-width="1"/>
+<text x="64" y="362.8" text-anchor="end" font-size="13" fill="#8a8f98">600</text>
+<line x1="76" y1="306.0" x2="750" y2="306.0" stroke="#e6e8eb" stroke-width="1"/>
+<text x="64" y="310.0" text-anchor="end" font-size="13" fill="#8a8f98">800</text>
+<line x1="76" y1="253.2" x2="750" y2="253.2" stroke="#e6e8eb" stroke-width="1"/>
+<text x="64" y="257.2" text-anchor="end" font-size="13" fill="#8a8f98">1000</text>
+<line x1="76" y1="200.4" x2="750" y2="200.4" stroke="#e6e8eb" stroke-width="1"/>
+<text x="64" y="204.4" text-anchor="end" font-size="13" fill="#8a8f98">1200</text>
+<line x1="76" y1="147.6" x2="750" y2="147.6" stroke="#e6e8eb" stroke-width="1"/>
+<text x="64" y="151.6" text-anchor="end" font-size="13" fill="#8a8f98">1400</text>
+<line x1="76" y1="94.8" x2="750" y2="94.8" stroke="#e6e8eb" stroke-width="1"/>
+<text x="64" y="98.8" text-anchor="end" font-size="13" fill="#8a8f98">1600</text>
+<line x1="76" y1="42.0" x2="750" y2="42.0" stroke="#e6e8eb" stroke-width="1"/>
+<text x="64" y="46.0" text-anchor="end" font-size="13" fill="#8a8f98">1800</text>
+<line x1="76.0" y1="438" x2="76.0" y2="444" stroke="#8a8f98" stroke-width="1"/>
+<text x="76.0" y="464" text-anchor="middle" font-size="13" fill="#8a8f98">1990</text>
+<line x1="150.9" y1="438" x2="150.9" y2="444" stroke="#8a8f98" stroke-width="1"/>
+<text x="150.9" y="464" text-anchor="middle" font-size="13" fill="#8a8f98">1995</text>
+<line x1="225.8" y1="438" x2="225.8" y2="444" stroke="#8a8f98" stroke-width="1"/>
+<text x="225.8" y="464" text-anchor="middle" font-size="13" fill="#8a8f98">2000</text>
+<line x1="300.7" y1="438" x2="300.7" y2="444" stroke="#8a8f98" stroke-width="1"/>
+<text x="300.7" y="464" text-anchor="middle" font-size="13" fill="#8a8f98">2005</text>
+<line x1="375.6" y1="438" x2="375.6" y2="444" stroke="#8a8f98" stroke-width="1"/>
+<text x="375.6" y="464" text-anchor="middle" font-size="13" fill="#8a8f98">2010</text>
+<line x1="450.4" y1="438" x2="450.4" y2="444" stroke="#8a8f98" stroke-width="1"/>
+<text x="450.4" y="464" text-anchor="middle" font-size="13" fill="#8a8f98">2015</text>
+<line x1="525.3" y1="438" x2="525.3" y2="444" stroke="#8a8f98" stroke-width="1"/>
+<text x="525.3" y="464" text-anchor="middle" font-size="13" fill="#8a8f98">2020</text>
+<line x1="600.2" y1="438" x2="600.2" y2="444" stroke="#8a8f98" stroke-width="1"/>
+<text x="600.2" y="464" text-anchor="middle" font-size="13" fill="#8a8f98">2025</text>
+<line x1="675.1" y1="438" x2="675.1" y2="444" stroke="#8a8f98" stroke-width="1"/>
+<text x="675.1" y="464" text-anchor="middle" font-size="13" fill="#8a8f98">2030</text>
+<line x1="750.0" y1="438" x2="750.0" y2="444" stroke="#8a8f98" stroke-width="1"/>
+<text x="750.0" y="464" text-anchor="middle" font-size="13" fill="#8a8f98">2035</text>
+<line x1="76" y1="438" x2="750" y2="438" stroke="#8a8f98" stroke-width="1.2"/>
+<polygon points="M630.2,305.4 L645.2,323.5 L660.1,315.7 L675.1,307.5 L690.1,299.1 L705.1,290.2 L720.0,287.8 L735.0,285.1 L750.0,282.1 L750.0,58.3 L735.0,82.3 L720.0,105.5 L705.1,128.0 L690.1,143.1 L675.1,157.7 L660.1,171.7 L645.2,185.1 L630.2,223.7" fill="#cfe3d8" opacity="0.85"/>
+<path d="M76.0,422.8 L91.0,421.8 L106.0,422.6 L120.9,422.4 L135.9,420.0 L150.9,416.6 L165.9,416.4 L180.8,415.2 L195.8,414.4 L210.8,414.1 L225.8,413.2 L240.8,413.1 L255.7,412.8 L270.7,411.1 L285.7,399.9 L300.7,393.6 L315.6,385.3 L330.6,378.5 L345.6,365.3 L360.6,379.4 L375.6,371.8 L390.5,362.6 L405.5,362.9 L420.5,367.4 L435.5,365.1 L450.4,370.2 L465.4,374.2 L480.4,367.4 L495.4,358.0 L510.4,356.8 L525.3,359.8 L540.3,330.1 L555.3,301.8 L570.3,306.6 L585.2,306.0" fill="none" stroke="#1b2a41" stroke-width="2.4"/>
+<path d="M570.3,306.6 L585.2,306.0 L600.2,299.5 L615.2,280.4" fill="none" stroke="#2f7d5d" stroke-width="2.4"/>
+<path d="M630.2,264.5 L645.2,254.3 L660.1,243.7 L675.1,232.6 L690.1,221.1 L705.1,209.1 L720.0,196.7 L735.0,183.7 L750.0,170.2" fill="none" stroke="#2f7d5d" stroke-width="2" stroke-dasharray="7 5"/>
+<line x1="585.2" y1="42" x2="585.2" y2="438" stroke="#8a8f98" stroke-width="1" stroke-dasharray="3 4"/>
+<text x="593.2" y="58" font-size="12" fill="#8a8f98">CEPCI stops here</text>
+<line x1="776" y1="54" x2="802" y2="54" stroke="#1b2a41" stroke-width="2.4"/>
+<text x="810" y="58" font-size="12" fill="#333">CEPCI, published</text>
+<line x1="776" y1="80" x2="802" y2="80" stroke="#2f7d5d" stroke-width="2.4"/>
+<text x="810" y="84" font-size="12" fill="#333">GreenEarthX, measured</text>
+<line x1="776" y1="106" x2="802" y2="106" stroke="#2f7d5d" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="810" y="110" font-size="12" fill="#333">GreenEarthX, projected</text>
+<rect x="776" y="126" width="26" height="12" fill="#cfe3d8" opacity="0.85"/>
+<text x="810" y="136" font-size="12" fill="#333">Low to high band</text>
+<text x="76" y="26" font-size="15" fill="#1b2a41">Plant cost index on the CEPCI scale, 1990-2035</text>
+</svg>
