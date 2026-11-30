@@ -245,6 +245,7 @@ Everything in this repository is reproducible from the pinned data. Nothing is h
 | Read every computed statistic | [`paper/metrics.json`](paper/metrics.json) |
 | Read every table as CSV | [`paper/tables/`](paper/tables) |
 | Inspect the location factors | [`data/location_factors.csv`](data/location_factors.csv) |
+| See continuous integration | [`.github/workflows/tests.yml`](.github/workflows/tests.yml) runs the suite and the controls on every push |
 
 The tests are organised by question:
 
@@ -272,7 +273,8 @@ A failed control test means an input series changed meaning. That run should not
 | `tests/` | Eight files, 99 tests, offline |
 | `docs/` | The figure generator and the four figures |
 | `ASSUMPTIONS.md` | Every assumption, with a machine-checked core |
-| `LICENSING.md`, `CONTRIBUTING.md`, `SECURITY.md` | The three licence layers, the contribution rules, the threat model |
+| `.github/` | The test workflow, the pull-request template, the issue templates |
+| `CODE_OF_CONDUCT.md`, `LICENSING.md`, `CONTRIBUTING.md`, `SECURITY.md` | The code of conduct, the three licence layers, the contribution rules, the threat model |
 
 ## Limitations
 
@@ -303,7 +305,10 @@ All three licences allow commercial use with attribution. The code licence adds 
 ## Contributing, security, citation
 
 - [`CONTRIBUTING.md`](CONTRIBUTING.md): what a pull request must contain, and the rules that are not negotiable.
+- [`CODE_OF_CONDUCT.md`](CODE_OF_CONDUCT.md): the Contributor Covenant.
 - [`SECURITY.md`](SECURITY.md): the threat model and the recommended repository settings.
 - [`CITATION.cff`](CITATION.cff): how to cite the paper and the code.
+
+The test suite and the controls run on every push through [`.github/workflows/tests.yml`](.github/workflows/tests.yml).
 
 Cite the paper and the code separately, and state that the values are produced by the GreenEarthX Index and not by CEPCI.

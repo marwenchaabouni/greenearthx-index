@@ -110,5 +110,5 @@ The values marked "code" are enforced by `tests/test_assumptions.py`, which read
 | ID | Assumption | Choice | Rationale and impact |
 | --- | --- | --- | --- |
 | A-43 | Cost basis | The index is on a US Gulf Coast basis, matching the basis of the plant-cost correlations in the reference texts | Any other location needs a location factor applied to the escalated result. |
-| A-44 | Location-factor source | Towler & Sinnott (2022), *Chemical Engineering Design*, 3rd ed., Table 7.7 | A published, citable table, the same reference as the companion method paper. |
+| A-44 | Location-factor source | Towler & Sinnott (2022), *Chemical Engineering Design*, 3rd ed., Table 7.7 | A published, citable table on a US Gulf Coast basis, the same basis as the plant-cost correlations in the reference texts. |
 | A-45 | Location-factor nature | Indicative relative construction costs, not current-year values and not time-varying | They carry the place dimension only; time is carried by the index. They move with exchange rates and local content and should be replaced by project-specific data where available. |

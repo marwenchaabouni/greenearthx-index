@@ -8,7 +8,7 @@ version = "1.0.0"
 description = "A forecastable plant-cost escalation index on the CEPCI scale, built only from public BLS and EIA data"
 requires-python = ">=3.10"
 license = { text = "Apache-2.0" }
-authors = [{ name = "Marwen Chaabouni", email = "marwen123.c@gmail.com" }]
+authors = [{ name = "Marwen Chaabouni" }]
 keywords = ["techno-economic assessment", "cost index", "CEPCI", "capex", "escalation"]
 classifiers = [
     "Programming Language :: Python :: 3",

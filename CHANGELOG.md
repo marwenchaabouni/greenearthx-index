@@ -21,6 +21,8 @@ First public version.
 - README states the objective (no open forward index exists for chemical plant capital cost), the behaviour and guarantees of the index, a plain-language explanation of the range, the location factors, and a prioritised next-steps section.
 - Three licence layers: Apache 2.0 for code and architecture, CC BY 4.0 for the model specification and the derived index, public domain plus CC BY 4.0 on the compilation for the input data.
 - Contribution rules, security policy and citation metadata.
+- Continuous integration (`.github/workflows/tests.yml`): the test suite and the controls run on Python 3.10 and 3.12 on every push.
+- Community files: `CODE_OF_CONDUCT.md` (Contributor Covenant 2.1), a pull-request template, and bug and feature issue templates.
 
 ### Changed
 

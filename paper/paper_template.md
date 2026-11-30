@@ -51,6 +51,7 @@ The last condition is the one most index work skips, and it is the one that matt
 3. A multi-horizon forecast backtest against four benchmarks, which shows where the index adds value and where it does not.
 4. A band calibrated on measured forecast error, replacing a judgement band whose empirical coverage is shown to be near zero at long horizons.
 5. A reference implementation with tests, a pinned data vintage, and a licensing and contribution structure suitable for public release.
+6. An indicative, cited location-factor layer that extends the escalation from its US Gulf Coast basis to a worldwide set of locations.
 
 ---
 
@@ -391,7 +392,7 @@ What can be said is narrower and still useful. The previous band covered {{v:leg
 | 2002 weights are stale | Unknown bias from the 2021 revision | Dirichlet perturbation across five scales |
 | Single explanatory variable | $\beta$ absorbs EPC margins and freight | Stated as identification caveat, not hidden |
 | Anchor at a single year | Join error inherited from 2024 | Anchor is a published value; exact by construction |
-| US cost basis | Not transferable without a location factor | Same limitation as the incumbent |
+| US cost basis | Not transferable without a location factor | An indicative, cited location layer ships with the package (Section 3.5) |
 
 ### 7.6 Comparison with the companion paper
 
@@ -488,7 +489,7 @@ For a company organisation repository the additional controls are ordinary: bran
 2. **Weight refresh.** The 2002 composition is the last fully published one. Any later revision is proprietary, so this cannot be fixed from public data alone.
 3. **Longer backtest sample.** The pinned vintage starts at 2013 because the model's base year is 2013. Extending the factor history would allow a 2001-2024 forecast backtest and a materially tighter estimate of the band.
 4. **Probabilistic formulation.** A state-space or Bayesian version would produce a genuine predictive interval instead of an error envelope.
-5. **Regional factors.** The index is US-basis. A location-factor layer is the natural extension for European and North African projects.
+5. **Derived location factors.** An indicative location-factor layer ships with the package (Section 3.5), on a US Gulf Coast basis. Replacing it with a derived, time-varying layer, built from exchange rates and local construction-cost indices, is the natural extension for non-US projects.
 
 ---
 
@@ -515,4 +516,5 @@ Every table in this paper is written to `paper/tables/` as both markdown and CSV
 3. U.S. Bureau of Labor Statistics. Producer Price Index and Current Employment Statistics series, public API v2.
 4. U.S. Energy Information Administration. Europe Brent Spot Price FOB, daily series.
 5. University of Manchester, Global Consumption and Emissions Database. CEPCI annual table, accessed 7 April 2026.
-6. GreenEarthX (2026). Escalation Rate for Chemical Engineering Process Plant. Companion paper, model and economic argument.
+6. GreenEarthX (2026). Escalation Rate for Chemical Engineering Process Plant. GreenEarthX method report.
+7. Towler, G., & Sinnott, R. (2022). *Chemical Engineering Design* (3rd ed.). Butterworth-Heinemann, Table 7.7, location factors.

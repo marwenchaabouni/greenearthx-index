@@ -41,7 +41,7 @@ The factors are in `data/location_factors.csv`, generated from `greenearthx_inde
 
 Towler, G., & Sinnott, R. (2022). *Chemical Engineering Design* (3rd ed.). Butterworth-Heinemann, Table 7.7, "Location factors".
 
-The same reference is used by the companion method paper.
+The values are on a US Gulf Coast basis, the same basis as the plant-cost correlations used throughout this project.
 
 ## Caveats
 
